@@ -1,0 +1,19 @@
+[project]
+name = "20261204"
+version = "0.1.0"
+description = "quantum optimization hands-on notebook"
+requires-python = ">=3.14"
+dependencies = [
+  "qiskit[visualization]>=2.4",
+  "qiskit-aer",
+  "qiskit-ibm-runtime>=0.50.0",
+  "qiskit-ibm-catalog",
+  "qopt-best-practices",
+  "qaoa-training-pipeline",
+  "qiskit-addon-opt-mapper",
+  "jupyterlab",
+]
+
+[tool.uv.sources]
+qopt-best-practices = { git = "https://github.com/qiskit-community/qopt-best-practices.git", rev = "a861d46e6d77c64b87124a50216995d2d2d6d5fe" }
+qaoa-training-pipeline = { git = "https://github.com/qiskit-community/qaoa_training_pipeline.git", rev = "4bad7bc13e132d29f5545d60fa655a6229baa05b" }
